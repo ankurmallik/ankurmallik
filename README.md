@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="Ankur Mallik. Network engineer who builds the automation. Animation: a leaf-spine network loses a link and traffic reroutes.">
+<img src="banner.svg" width="100%" alt="Ankur Mallik. Network engineer who builds the automation. The name is drawn as six-strand fibre cable with light running through it.">
 
 Network engineer and technical lead in Bengaluru, India, with 16+ years in enterprise networking across banking, manufacturing and BPO, including seven years leading a seven-engineer team. These days I work on data center and security networks, and write Python tools that take the repetitive work out of running them.
 
