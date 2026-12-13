@@ -27,4 +27,17 @@ New repositories will appear here as they're ready. Anything I can share will be
 - Cisco CCNP Security
 - Cisco CCNA Cybersecurity
 - Cisco Certified Specialist: Security Core, Security Identity Management, Enterprise Core
-- And an extremely long list of certifications I let expire
+
+And an extremely long list of certifications I let expire:
+
+| Cisco certification | Held |
+|---|---|
+| CCNP Enterprise | 2011 to 2021 |
+| CCNP Routing and Switching | 2011 to 2021 |
+| CCDP | 2017 to 2021 |
+| CCDA | 2017 to 2021 |
+| CCNA | 2009 to 2021 |
+| CCNA Routing and Switching | 2009 to 2021 |
+| CCNA Security | 2012 to 2021 |
+| Certified Specialist: Enterprise Design | 2017 to 2021 |
+| Certified Specialist: Enterprise Advanced Infrastructure | 2011 to 2021 |
