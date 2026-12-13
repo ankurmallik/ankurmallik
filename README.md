@@ -24,5 +24,7 @@ New repositories will appear here as they're ready. Anything I can share will be
 ### Certifications
 
 - Palo Alto Networks Certified Next-Generation Firewall Engineer
-- Cisco CCNP Enterprise (ENCOR) and CCNP Security (SCOR, SISE)
-- Cisco Certified Specialist: Enterprise Core, Enterprise Design, Enterprise Advanced Infrastructure
+- Cisco CCNP Security
+- Cisco CCNA Cybersecurity
+- Cisco Certified Specialist: Security Core, Security Identity Management, Enterprise Core
+- And an extremely long list of certifications I let expire
